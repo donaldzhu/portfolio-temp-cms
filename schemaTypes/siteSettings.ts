@@ -42,6 +42,11 @@ export const siteSettings = defineType({
       title: 'Old site thumbnail',
       type: 'image',
     }),
+    defineField({
+      name: 'newSiteThumbnail',
+      title: 'New site thumbnail',
+      type: 'image',
+    }),
   ],
   preview: {
     select: { title: 'title' },
